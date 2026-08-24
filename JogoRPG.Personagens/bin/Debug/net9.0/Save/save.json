@@ -1,0 +1,10 @@
+{
+  "Nome": "Vinidor",
+  "Classe": "Paladino",
+  "Nivel": 1,
+  "Experiencia": 15,
+  "Vida": 130,
+  "VidaMaxima": 130,
+  "Dano": 30,
+  "Ouro": 10
+}
