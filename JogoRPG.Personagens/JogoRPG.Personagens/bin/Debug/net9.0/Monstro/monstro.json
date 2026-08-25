@@ -1,0 +1,110 @@
+{
+  "Monstros": [
+    {
+      "Id": 1,
+      "Nome": "Goblin",
+      "HpMaximo": 50,
+      "DanoBase": 12,
+      "Defesa": 3,
+      "Elemento": "Terra",
+      "XpConcedido": 25,
+      "OuroConcedido": 10,
+      "Descricao": "Uma pequena criatura verde, traiçoeira e ágil.",
+      "Area": "",
+      "EhChefe": false
+    },
+    {
+      "Id": 2,
+      "Nome": "Esqueleto",
+      "HpMaximo": 80,
+      "DanoBase": 18,
+      "Defesa": 5,
+      "Elemento": "Trevas",
+      "XpConcedido": 45,
+      "OuroConcedido": 20,
+      "Descricao": "Restos reanimados de um antigo guerreiro.",
+      "Area": "",
+      "EhChefe": false
+    },
+    {
+      "Id": 3,
+      "Nome": "Orc",
+      "HpMaximo": 140,
+      "DanoBase": 28,
+      "Defesa": 10,
+      "Elemento": "Terra",
+      "XpConcedido": 90,
+      "OuroConcedido": 45,
+      "Descricao": "Um humanoide forte e agressivo, empunhando um machado genérico.",
+      "Area": "",
+      "EhChefe": false
+    },
+    {
+      "Id": 4,
+      "Nome": "Zumbi",
+      "HpMaximo": 110,
+      "DanoBase": 15,
+      "Defesa": 2,
+      "Elemento": "Trevas",
+      "XpConcedido": 50,
+      "OuroConcedido": 15,
+      "Descricao": "Um cadáver lento porém resistente que ataca sem piedade.",
+      "Area": "",
+      "EhChefe": false
+    },
+    
+    {
+      "Id": 5,
+      "Nome": "Dragão",
+      "HpMaximo": 450,
+      "DanoBase": 65,
+      "Defesa": 25,
+      "Elemento": "Fogo",
+      "XpConcedido": 500,
+      "OuroConcedido": 300,
+      "Descricao": "Uma fera lendária capaz de incinerar tudo com seu sopro flamejante.",
+      "Area": "",
+      "EhChefe": true
+    },
+    
+    {
+      "Id": 6,
+      "Nome": "Espírito das Ruínas",
+      "HpMaximo": 95,
+      "DanoBase": 22,
+      "Defesa": 6,
+      "Elemento": "Trevas",
+      "XpConcedido": 70,
+      "OuroConcedido": 35,
+      "Descricao": "Uma alma presa entre as pedras antigas, incapaz de descansar.",
+      "Area": "RuinasAntigas",
+      "EhChefe": false
+    },
+    {
+      "Id": 7,
+      "Nome": "Golem de Pedra Antigo",
+      "HpMaximo": 160,
+      "DanoBase": 20,
+      "Defesa": 18,
+      "Elemento": "Terra",
+      "XpConcedido": 85,
+      "OuroConcedido": 40,
+      "Descricao": "Uma construção mágica que ainda protege os corredores esquecidos.",
+      "Area": "RuinasAntigas",
+      "EhChefe": false
+    },
+    {
+      "Id": 8,
+      "Nome": "Guardião das Ruínas",
+      "HpMaximo": 600,
+      "DanoBase": 55,
+      "Defesa": 30,
+      "Elemento": "Trevas",
+      "XpConcedido": 400,
+      "OuroConcedido": 250,
+      "Descricao": "O último protetor das Ruínas Antigas, adormecido há séculos.",
+      "Area": "RuinasAntigas",
+      "EhChefe": true
+    }
+  ]
+}

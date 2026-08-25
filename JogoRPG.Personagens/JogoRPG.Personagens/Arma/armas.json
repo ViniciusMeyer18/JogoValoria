@@ -1,0 +1,36 @@
+{
+  "Armas": [
+    {
+      "Id": 1,
+      "Nome": "Espada Longa de Aço",
+      "DanoBase": 25,
+      "Elemento": "Fogo",
+      "Descricao": "Uma espada bem forjada, perfeita para corte rápido.",
+      "Preco": 100
+    },
+    {
+      "Id": 2,
+      "Nome": "Machado de Guerra",
+      "DanoBase": 35,
+      "Elemento": "Terra",
+      "Descricao": "Lento, porém inflige um dano devastador.",
+      "Preco": 150
+    },
+    {
+      "Id": 3,
+      "Nome": "Arco Recurvo Caçador",
+      "DanoBase": 20,
+      "Elemento": "Vento",
+      "Descricao": "Ideal para disparos de longa distância com alta precisão.",
+      "Preco": 120
+    },
+    {
+      "Id": 4,
+      "Nome": "Cajado Arcano",
+      "DanoBase": 30,
+      "Elemento": "Agua",
+      "Descricao": "Canaliza a energia mágica para potencializar feitiços.",
+      "Preco": 140
+    }
+  ]
+}
